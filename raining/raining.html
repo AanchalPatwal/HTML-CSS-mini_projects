@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>raining</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    body{
+        height:100vh;
+        width:100vw;
+        background-image:url("https://static.vecteezy.com/system/resources/thumbnails/053/870/649/small_2x/misty-mountain-village-in-autumn-photo.jpeg");
+        background-repeat:no-repeat;
+        background-size:100% 100%;
+        position:relative;
+    }
+    .rain{
+        height:100vh;
+        width:100vw;
+        position:absolute;
+        inset:0;
+       background-image:
+        repeating-linear-gradient(
+            120deg,
+            transparent 0px,
+            transparent 10px,
+            rgba(255, 255, 255, 0.9) 11px,
+            transparent 12px,
+            transparent 25px
+        );
+        background-size: 30px 40px;
+        animation: rain 0.5s linear infinite;
+          pointer-events: none;
+}
+
+@keyframes rain {
+
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 10% 100%;
+    }
+
+}
+    
+</style>
+</head>
+<body>
+<div class="rain"></div>
+    
+</body>
+</html>

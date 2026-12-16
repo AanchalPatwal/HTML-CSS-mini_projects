@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunar Eclipse</title>
+    <style>
+        *{
+            margin: 0;
+            padding:0;
+            box-sizing: border-box;
+        }
+
+        body{
+            width:100vw;
+            height: 100vh;
+            background-color: antiquewhite;
+            display: grid;
+            place-items: center;
+        }
+
+        .box{
+            height:50vh;
+            width:50vw;
+            background-color: rgb(141, 141, 6);
+            border-radius: 10px;
+            display: grid;
+            place-items: center;
+            animation: skychange 10s ease-in-out infinite;
+        }
+
+        .circle{
+            width:18vw;
+            aspect-ratio:1;
+            background-color:rgb(240, 136, 10);
+            border-radius: 50%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .circle::after{
+            content: "";
+            position: absolute;
+            top:0;
+            left:0;
+            height: 9rem;
+            width:9rem;
+            background-color: black;
+            border-radius: 50%;
+            animation: moonwalk 10s ease-in-out infinite;
+        }
+
+        @keyframes moonwalk{
+            0%{
+                translate:100%;
+                scale:0.8;
+            }
+            50%{
+                translate: 0;
+                scale:0.98;
+                box-shadow: 0px 48px  100px 0.8px #333;
+            }
+            100%{
+                translate:-100%;
+            }
+        }
+
+        @keyframes skychange{
+            0%{
+                background-color:rgb(141, 141, 6) ;
+            }
+            25%{
+                background-color:rgb(100, 100, 23) ;
+            }
+            50%{
+                background-color:rgb(26, 20, 12) ;
+            }
+            75%{
+                background-color:rgb(100, 100, 23) ;
+            }
+            100%{
+                background-color:rgb(141, 141, 6) ;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="circle"></div>
+    </div>
+</body>
+</html>

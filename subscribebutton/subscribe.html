@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscribe</title>
+    <style>
+        *{
+            margin: 0;
+            padding:0;
+            box-sizing: border-box;
+            font-family: "urbanist";
+        }
+        body{
+            width:100vw;
+            aspect-ratio:1;
+            background-color:#191825;
+            display: grid;
+            place-items: center;
+        }
+        h1{
+            text-align: center;
+            font-size: 5rem;
+            font-weight: bold;
+            color:#fff;
+            position:relative;
+        }
+
+        h1::before{
+            content:"SUBSCRIBE!";
+            color:yellow;
+            position:absolute;
+            top:0;
+            left:0;
+            border-right: 2px solid yellow;
+            width:40%;
+            overflow: hidden;
+            animation:movement 3s linear infinite alternate;
+        }
+
+        @keyframes movement{
+            0%{
+                width:0;
+            }
+            50%{
+                width: 100%;
+            }
+            100%{
+                width:0;
+            }
+            
+        }
+        
+
+
+    </style>
+</head>
+<body>
+    <h1>
+        SUBSCRIBE!
+    </h1>
+</body>
+</html>

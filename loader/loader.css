@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+body{
+    height:100vh;
+    background-color:black;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    
+}
+
+.loader{
+    height:20rem;
+    width:20rem;
+    background-color: #fff;
+    border-radius: 50%;
+    position:relative;
+    animation:rotating-loader 1s linear infinite;
+}
+
+.loader::before{
+    content:"";
+    width:15rem;
+    height:15rem;
+    border-radius: 50%;
+    position:absolute;
+    top:0;
+    left:0;
+    background-color: black;
+
+}
+.loader::after{
+    content:"";
+    height:5rem;
+    width:5rem;
+    background-color:#fff;
+    border-radius:50%;
+    position:absolute;
+    top:-45px;
+    left:80px;
+    box-shadow: 10px 10px 60px #fff;
+}
+
+
+@keyframes rotating-loader{ 
+    100%{
+        transform: rotate(360deg);
+    }
+}
